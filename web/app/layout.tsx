@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from '@vercel/analytics/next';
 import { NavBar } from "@/components/nav-bar";
 import "./globals.css";
 
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="bg-base text-text min-h-screen antialiased">
         <NavBar />
         <div className="pb-20 md:pb-0">{children}</div>
+        <Analytics />
       </body>
     </html>
   );
